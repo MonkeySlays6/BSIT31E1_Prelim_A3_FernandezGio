@@ -1,4 +1,4 @@
 <Solution>
   <Project Path="HttpClientStarter/HttpClientStarter.csproj" />
-  <Project Path="WeatherForecast/WeatherForecast.csproj" Id="34b5f4b5-b7b5-4f0c-83d0-f1f1a51af6ea" />
+  <Project Path="HttpServer/HttpServer.csproj" Id="1ee991ef-e8f1-4920-83a8-c5ea39d2532b" />
 </Solution>

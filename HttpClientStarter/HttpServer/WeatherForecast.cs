@@ -1,4 +1,4 @@
-namespace WeatherForecast
+namespace HttpServer
 {
     public class WeatherForecast
     {
